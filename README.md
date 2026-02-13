@@ -49,6 +49,7 @@ A curated list of awesome Vagrant resources, plugins, tutorials and other nice t
 * [Veewee](https://github.com/jedi4ever/veewee) - a tool for easily (and repeatedly) building custom Vagrant base boxes, KVMs, and virtual machine images.
 * [Vagrant plugin for ZSH shell](https://github.com/robbyrussell/oh-my-zsh/wiki/Plugins#vagrant) - auto-complete for commands, task names, box names and built-in documentation.
 * [CLI Vagrant Manager](https://github.com/MunGell/vgm) - simple command-line tool to manage multiple vagrant boxes
+* [RADP Vagrant Framework](https://github.com/xooooooooox/radp-vagrant-framework) - YAML-driven framework for managing multi-machine Vagrant environments with configuration inheritance and modular provisioning.
 
 ## Desktop tools
 
